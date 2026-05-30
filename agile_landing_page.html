@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turn Project Chaos into Delivery Clarity — in Just 60 Days</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="2" height="2" fill="white" opacity="0.1"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subheadline {
+            font-size: 1.4rem;
+            font-weight: 300;
+            margin-bottom: 40px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        /* Main Content */
+        .main-content {
+            background: white;
+            margin-top: -50px;
+            border-radius: 30px 30px 0 0;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 -10px 50px rgba(0,0,0,0.15);
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2d3748;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #718096;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        /* Pain Points */
+        .pain-points {
+            background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%);
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pain-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #f56565;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .pain-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .pain-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* Solution Section */
+        .solution {
+            background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+        }
+
+        .solution-box {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+
+        /* Packages */
+        .packages {
+            background: #f7fafc;
+        }
+
+        .package-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 6px solid #667eea;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .package-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .package-card.featured {
+            border-top-color: #f6ad55;
+            transform: scale(1.05);
+        }
+
+        .package-card.featured::before {
+            background: linear-gradient(90deg, #f6ad55, #ed8936);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #f6ad55, #ed8936);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .package-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+
+        .package-timeline {
+            font-size: 1.1rem;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #667eea;
+            margin: 20px 0;
+        }
+
+        .package-outcome {
+            font-size: 1.1rem;
+            color: #4a5568;
+            line-height: 1.8;
+            padding: 20px;
+            background: #f7fafc;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        /* Benefits */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .benefit-text {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+
+        /* Testimonial */
+        .testimonial {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffd6e8 100%);
+        }
+
+        .testimonial-box {
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+            position: relative;
+            max-width: 900px;
+            margin: 40px auto 0;
+        }
+
+        .quote-icon {
+            font-size: 5rem;
+            color: #667eea;
+            opacity: 0.2;
+            position: absolute;
+            top: 20px;
+            left: 30px;
+        }
+
+        .testimonial-text {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #2d3748;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-size: 1.1rem;
+            color: #718096;
+            font-weight: 600;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .btn {
+            padding: 20px 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #667eea;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* Target Audience */
+        .target-audience {
+            background: #f7fafc;
+        }
+
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .audience-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .audience-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .audience-emoji {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .audience-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 15px;
+        }
+
+        .audience-text {
+            font-size: 1.1rem;
+            color: #718096;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .subheadline {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .package-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .package-card.featured {
+                transform: scale(1);
+            }
+
+            .testimonial-box {
+                padding: 40px 30px;
+            }
+
+            .cta-title {
+                font-size: 2rem;
+            }
+
+            .btn {
+                padding: 15px 35px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Turn Project Chaos into Delivery Clarity<br>— in Just 60 Days</h1>
+                <p class="subheadline">
+                    Transform the way your organization plans, executes, and delivers. Our Agile Project Management frameworks bring enterprise-level discipline to growing businesses ready to scale.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Pain Points Section -->
+        <section class="section pain-points">
+            <div class="container">
+                <h2 class="section-title">⚠️ The Pain Points You're Facing</h2>
+                <div class="pain-grid">
+                    <div class="pain-card">
+                        <div class="pain-icon">📅</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">Chronic Schedule Slippage</h3>
+                        <p>Your projects consistently miss deadlines by 30-60%, eroding client trust and creating internal firefighting mode. You're constantly explaining delays instead of celebrating wins.</p>
+                    </div>
+                    <div class="pain-card">
+                        <div class="pain-icon">🔀</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">Accountability Black Holes</h3>
+                        <p>When something goes wrong, finger-pointing begins because no one owns outcomes. Teams duplicate work or miss dependencies entirely while everyone assumes "someone else" is handling it.</p>
+                    </div>
+                    <div class="pain-card">
+                        <div class="pain-icon">📊</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">Visibility Vacuum</h3>
+                        <p>Executives ask "Where are we?" and get 5 different answers from 5 different people. Your status reports are either out-of-date before they're sent or so vague they're meaningless.</p>
+                    </div>
+                    <div class="pain-card">
+                        <div class="pain-icon">🔌</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">Leadership Blindspots</h3>
+                        <p>Your C-suite can't connect project activity to business outcomes. They're approving budgets without understanding ROI, and by the time problems surface, it's too late to course-correct.</p>
+                    </div>
+                    <div class="pain-card">
+                        <div class="pain-icon">⚙️</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">The Agile Theater Problem</h3>
+                        <p>You've adopted Agile ceremonies and terminology, but nothing actually changed. Teams hold stand-ups that feel like status reports, sprints that don't deliver, and retrospectives where the same issues resurface every time.</p>
+                    </div>
+                    <div class="pain-card">
+                        <div class="pain-icon">💸</div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #2d3748; margin-bottom: 12px;">Budget Hemorrhaging</h3>
+                        <p>Projects routinely exceed budgets by 25-40% due to scope creep, rework, and inefficient resource allocation. Finance is demanding better forecasting, but you lack the data to provide it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="section solution">
+            <div class="container">
+                <h2 class="section-title">✅ Our Solution: Agile Delivery Reinvented</h2>
+                <div class="solution-box">
+                    <p style="font-size: 1.3rem; color: #2d3748; text-align: center; line-height: 1.9;">
+                        We help you implement and operationalize Agile frameworks tailored to your business reality — not textbook theory. Our approach blends delivery speed, governance, and stakeholder engagement to create measurable results in weeks, not months.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages Section -->
+        <section class="section packages">
+            <div class="container">
+                <h2 class="section-title">💼 Three Engagement Options</h2>
+                <p class="section-subtitle">Choose the transformation path that matches your ambition</p>
+                <div class="package-grid">
+                    <div class="package-card">
+                        <h3 class="package-name">Agile Ignition</h3>
+                        <p class="package-timeline">⏱️ 4 Weeks</p>
+                        <div class="package-price">$1,000</div>
+                        <div class="package-outcome">
+                            <strong>Transformation Outcome:</strong><br>
+                            Launch Agile operations and deliver your first sprint successfully.
+                        </div>
+                    </div>
+
+                    <div class="package-card featured">
+                        <span class="featured-badge">Most Popular</span>
+                        <h3 class="package-name">Agile Momentum</h3>
+                        <p class="package-timeline">⏱️ 6 Weeks</p>
+                        <div class="package-price">$2,000</div>
+                        <div class="package-outcome">
+                            <strong>Transformation Outcome:</strong><br>
+                            Scale Agile across teams and boost delivery speed by up to 40%.
+                        </div>
+                    </div>
+
+                    <div class="package-card">
+                        <h3 class="package-name">Agile Enterprise Evolution</h3>
+                        <p class="package-timeline">⏱️ 8 Weeks</p>
+                        <div class="package-price">$3,000</div>
+                        <div class="package-outcome">
+                            <strong>Transformation Outcome:</strong><br>
+                            Institutionalize Agile governance and portfolio-level transparency.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🌟 Key Benefits</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🚀</div>
+                        <h3 class="benefit-title">Accelerate Delivery</h3>
+                        <p class="benefit-text">Cut project cycle times by 30–50%.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">👁️</div>
+                        <h3 class="benefit-title">Enhance Visibility</h3>
+                        <p class="benefit-text">Dashboards and metrics that give leadership control.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💪</div>
+                        <h3 class="benefit-title">Empower Teams</h3>
+                        <p class="benefit-text">Foster ownership, accountability, and collaboration.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">✨</div>
+                        <h3 class="benefit-title">Delight Stakeholders</h3>
+                        <p class="benefit-text">Establish predictable delivery and communication rhythms.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🏛️</div>
+                        <h3 class="benefit-title">Build Governance</h3>
+                        <p class="benefit-text">Introduce structure without killing flexibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="section testimonial">
+            <div class="container">
+                <h2 class="section-title">💬 Client Impact</h2>
+                <div class="testimonial-box">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">
+                        Within 45 days, our delivery cycle time dropped by 38%, and our leadership finally had real-time visibility into every sprint. This was the turning point for our operations.
+                    </p>
+                    <p class="testimonial-author">— VP, Operations, Mid-Market SaaS Firm</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience Section -->
+        <section class="section target-audience">
+            <div class="container">
+                <h2 class="section-title">🧭 Who We Work With</h2>
+                <div class="audience-grid">
+                    <div class="audience-card">
+                        <div class="audience-emoji">🚀</div>
+                        <h3 class="audience-title">Startups</h3>
+                        <p class="audience-text">Seeking delivery structure and speed.</p>
+                    </div>
+                    <div class="audience-card">
+                        <div class="audience-emoji">📈</div>
+                        <h3 class="audience-title">Mid-Market Firms</h3>
+                        <p class="audience-text">Scaling operations across multiple projects.</p>
+                    </div>
+                    <div class="audience-card">
+                        <div class="audience-emoji">🎯</div>
+                        <h3 class="audience-title">Mission-Driven Teams</h3>
+                        <p class="audience-text">That need measurable governance without bureaucracy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">🚀 Build Delivery Momentum</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 20px; opacity: 0.95;">Schedule Your Free Agile Strategy Session</p>
+            <div class="cta-buttons">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfjSFvMcJs7mTTKVAYwLJuKLREuGnFjytJUo7pHQvIlOJmWpQ/viewform?usp=publish-editor" target="_blank" class="btn btn-primary">Book My Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.pain-card, .package-card, .benefit-card, .audience-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
